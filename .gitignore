@@ -1,0 +1,21 @@
+# Este repositório publica só o componente (src/ e packages/).
+samples/
+server-sample/
+
+# Compilados e arquivos locais do Delphi
+*.dcu
+*.dcp
+*.bpl
+*.bpi
+*.exe
+*.dll
+*.map
+*.drc
+*.identcache
+*.local
+*.stat
+*.~*
+__history/
+__recovery/
+Win32/
+Win64/

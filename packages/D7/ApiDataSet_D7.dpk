@@ -1,0 +1,22 @@
+package ApiDataSet_D7;
+
+{$DESCRIPTION 'API DataSet - APIs REST como TDataSet'}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  dbrtl,
+  dsnap;
+
+contains
+  ApiCompat in '..\..\src\ApiCompat.pas',
+  ApiJson in '..\..\src\ApiJson.pas',
+  ApiHttp in '..\..\src\ApiHttp.pas',
+  ApiClient in '..\..\src\ApiClient.pas',
+  ApiJsonDataSet in '..\..\src\ApiJsonDataSet.pas',
+  ApiDataSet in '..\..\src\ApiDataSet.pas',
+  ApiCommand in '..\..\src\ApiCommand.pas',
+  ApiDataSetReg in '..\..\src\ApiDataSetReg.pas';
+
+end.
